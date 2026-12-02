@@ -1,0 +1,3 @@
+raw_telemetry.csv: total=500, accepted=482, rejected=15, duplicates=3, rejection_rate=3.00%
+daemon_burst.csv: total=200, accepted=194, rejected=6, duplicates=0, rejection_rate=3.00%
+harvested_api.json: total=100, accepted=91, rejected=9, duplicates=0, rejection_rate=9.00%

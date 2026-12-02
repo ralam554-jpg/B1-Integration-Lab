@@ -1,0 +1,2086 @@
+[
+  {
+    "event_id": "EVT-1001",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T08:02:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 23.7
+      },
+      {
+        "metric": "humidity",
+        "val": 54
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1002",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T08:04:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 24.7
+      },
+      {
+        "metric": "humidity",
+        "val": 47
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1003",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T08:06:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 25.5
+      },
+      {
+        "metric": "humidity",
+        "val": 49
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1004",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T08:08:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 24.4
+      },
+      {
+        "metric": "humidity",
+        "val": 51
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1005",
+    "timestamp": "2026-11-27T08:10:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 25.4
+      },
+      {
+        "metric": "humidity",
+        "val": 61
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1006",
+    "device_id": "esp32-paris-01",
+    "timestamp": "2026-11-27T08:12:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 23.8
+      },
+      {
+        "metric": "humidity",
+        "val": 46
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1007",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T08:14:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 24.8
+      },
+      {
+        "metric": "humidity",
+        "val": 56
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1008",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T08:16:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 20.4
+      },
+      {
+        "metric": "humidity",
+        "val": 58
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1009",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T08:18:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 20.2
+      },
+      {
+        "metric": "humidity",
+        "val": 59
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1010",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T08:20:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 19.3
+      },
+      {
+        "metric": "humidity",
+        "val": 60
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1011",
+    "device_id": "esp32-paris-01",
+    "timestamp": "2026-11-27T08:22:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 20.5
+      },
+      {
+        "metric": "humidity",
+        "val": 52
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1012",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T08:24:00Z",
+    "active": "yes",
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 22.4
+      },
+      {
+        "metric": "humidity",
+        "val": 51
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1013",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T08:26:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 22.3
+      },
+      {
+        "metric": "humidity",
+        "val": 62
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1014",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T08:28:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 26.0
+      },
+      {
+        "metric": "humidity",
+        "val": 61
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1015",
+    "device_id": "esp32-paris-01",
+    "timestamp": "2026-11-27T08:30:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 24.6
+      },
+      {
+        "metric": "humidity",
+        "val": 54
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1016",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T08:32:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 23.5
+      },
+      {
+        "metric": "humidity",
+        "val": 59
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1017",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T08:34:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 23.2
+      },
+      {
+        "metric": "humidity",
+        "val": 48
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1018",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T08:36:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 22.7
+      },
+      {
+        "metric": "humidity",
+        "val": 55
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1019",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T08:38:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 23.4
+      },
+      {
+        "metric": "humidity",
+        "val": 59
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1020",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T08:40:00Z",
+    "active": true,
+    "readings": [],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1021",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T08:42:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 21.2
+      },
+      {
+        "metric": "humidity",
+        "val": 47
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1022",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T08:44:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 26.5
+      },
+      {
+        "metric": "humidity",
+        "val": 47
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1023",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T08:46:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 24.6
+      },
+      {
+        "metric": "humidity",
+        "val": 60
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1024",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T08:48:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 21.5
+      },
+      {
+        "metric": "humidity",
+        "val": 49
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1025",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T08:50:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 21.3
+      },
+      {
+        "metric": "humidity",
+        "val": 56
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1026",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T08:52:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 26.2
+      },
+      {
+        "metric": "humidity",
+        "val": 50
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1027",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T08:54:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 26.6
+      },
+      {
+        "metric": "humidity",
+        "val": 42
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1028",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T08:56:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 180.5
+      },
+      {
+        "metric": "humidity",
+        "val": 60
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1029",
+    "device_id": "esp32-paris-01",
+    "timestamp": "2026-11-27T08:58:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 21.8
+      },
+      {
+        "metric": "humidity",
+        "val": 52
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1030",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T09:00:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 25.0
+      },
+      {
+        "metric": "humidity",
+        "val": 44
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1031",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T09:02:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 25.6
+      },
+      {
+        "metric": "humidity",
+        "val": 46
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1032",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T09:04:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 20.1
+      },
+      {
+        "metric": "humidity",
+        "val": 57
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1033",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T09:06:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 20.9
+      },
+      {
+        "metric": "humidity",
+        "val": 59
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1034",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T09:08:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 24.1
+      },
+      {
+        "metric": "humidity",
+        "val": 39
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1035",
+    "device_id": "esp32-paris-01",
+    "timestamp": "2026-11-27T09:10:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 22.3
+      },
+      {
+        "metric": "humidity",
+        "val": 60
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1036",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T09:12:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 19.8
+      },
+      {
+        "metric": "humidity",
+        "val": 62
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1037",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T09:14:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": "NaN"
+      },
+      {
+        "metric": "humidity",
+        "val": 55
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1038",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T09:16:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 22.3
+      },
+      {
+        "metric": "humidity",
+        "val": 53
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1039",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T09:18:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 24.2
+      },
+      {
+        "metric": "humidity",
+        "val": 62
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1040",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T09:20:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 21.6
+      },
+      {
+        "metric": "humidity",
+        "val": 58
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1041",
+    "device_id": "esp32-paris-01",
+    "timestamp": "2026-11-27T09:22:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 26.3
+      },
+      {
+        "metric": "humidity",
+        "val": 40
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1042",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T09:24:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 23.3
+      },
+      {
+        "metric": "humidity",
+        "val": 61
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1043",
+    "device_id": "esp32-paris-01",
+    "timestamp": "2026-11-27T09:26:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 26.3
+      },
+      {
+        "metric": "humidity",
+        "val": 43
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1044",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T09:28:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 26.1
+      },
+      {
+        "metric": "humidity",
+        "val": 43
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1045",
+    "device_id": "esp32-paris-01",
+    "timestamp": "2026-11-27T09:30:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 27.0
+      },
+      {
+        "metric": "humidity",
+        "val": 50
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1046",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T09:32:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 20.5
+      },
+      {
+        "metric": "humidity",
+        "val": 61
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1047",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T09:34:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 26.0
+      },
+      {
+        "metric": "humidity",
+        "val": 38
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1048",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T09:36:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 23.5
+      },
+      {
+        "metric": "humidity",
+        "val": 41
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1049",
+    "device_id": "esp32-paris-03",
+    "timestamp": null,
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 21.3
+      },
+      {
+        "metric": "humidity",
+        "val": 58
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1050",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T09:40:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 26.1
+      },
+      {
+        "metric": "humidity",
+        "val": 42
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1051",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T09:42:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 21.2
+      },
+      {
+        "metric": "humidity",
+        "val": 41
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1052",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T09:44:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 20.3
+      },
+      {
+        "metric": "humidity",
+        "val": 52
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1053",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T09:46:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 24.7
+      },
+      {
+        "metric": "humidity",
+        "val": 38
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1054",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T09:48:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 25.3
+      },
+      {
+        "metric": "humidity",
+        "val": 56
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1055",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T09:50:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 20.4
+      },
+      {
+        "metric": "humidity",
+        "val": 58
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1056",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T09:52:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 25.6
+      },
+      {
+        "metric": "humidity",
+        "val": 54
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1057",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T09:54:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 19.7
+      },
+      {
+        "metric": "humidity",
+        "val": 59
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1058",
+    "device_id": "esp32-paris-01",
+    "timestamp": "2026-11-27T09:56:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 20.5
+      },
+      {
+        "metric": "humidity",
+        "val": 42
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1059",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T09:58:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 21.6
+      },
+      {
+        "metric": "humidity",
+        "val": 45
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1060",
+    "device_id": "esp32-paris-01",
+    "timestamp": "2026-11-27T10:00:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 21.1
+      },
+      {
+        "metric": "humidity",
+        "val": 45
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1061",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T10:02:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 25.0
+      },
+      {
+        "metric": "humidity",
+        "val": 48
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1062",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T10:04:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 23.7
+      },
+      {
+        "metric": "humidity",
+        "val": 56
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1062",
+    "device_id": "esp32-paris-01",
+    "timestamp": "2026-11-27T10:06:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 21.1
+      },
+      {
+        "metric": "humidity",
+        "val": 49
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1064",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T10:08:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 19.5
+      },
+      {
+        "metric": "humidity",
+        "val": 41
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1065",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T10:10:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 21.5
+      },
+      {
+        "metric": "humidity",
+        "val": 50
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1066",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T10:12:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 24.5
+      },
+      {
+        "metric": "humidity",
+        "val": 58
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1067",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T10:14:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 21.9
+      },
+      {
+        "metric": "humidity",
+        "val": 45
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1068",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T10:16:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 26.7
+      },
+      {
+        "metric": "humidity",
+        "val": 53
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1069",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T10:18:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 22.6
+      },
+      {
+        "metric": "humidity",
+        "val": 57
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1070",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T10:20:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 22.3
+      },
+      {
+        "metric": "humidity",
+        "val": 55
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1071",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T10:22:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 25.1
+      },
+      {
+        "metric": "humidity",
+        "val": 59
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1072",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T10:24:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 25.1
+      },
+      {
+        "metric": "humidity",
+        "val": 59
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1073",
+    "device_id": "esp32-paris-01",
+    "timestamp": "2026-11-27T10:26:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 23.2
+      },
+      {
+        "metric": "humidity",
+        "val": 54
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1074",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T10:28:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 19.6
+      },
+      {
+        "metric": "humidity",
+        "val": 56
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1075",
+    "device_id": "unknown-node-99",
+    "timestamp": "2026-11-27T10:30:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 19.5
+      },
+      {
+        "metric": "humidity",
+        "val": 55
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1076",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T10:32:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 23.6
+      },
+      {
+        "metric": "humidity",
+        "val": 42
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1077",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T10:34:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 21.6
+      },
+      {
+        "metric": "humidity",
+        "val": 54
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1078",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T10:36:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 19.9
+      },
+      {
+        "metric": "humidity",
+        "val": 44
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1079",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T10:38:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 19.7
+      },
+      {
+        "metric": "humidity",
+        "val": 54
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1080",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T10:40:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 25.5
+      },
+      {
+        "metric": "humidity",
+        "val": 52
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1081",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T10:42:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 23.1
+      },
+      {
+        "metric": "humidity",
+        "val": 52
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1082",
+    "device_id": "esp32-paris-01",
+    "timestamp": "2026-11-27T10:44:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 23.5
+      },
+      {
+        "metric": "humidity",
+        "val": 59
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1083",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T10:46:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 24.8
+      },
+      {
+        "metric": "humidity",
+        "val": 50
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1084",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T10:48:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 25.5
+      },
+      {
+        "metric": "humidity",
+        "val": 61
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1085",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T10:50:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 23.6
+      },
+      {
+        "metric": "humidity",
+        "val": 39
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1086",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T10:52:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 21.8
+      },
+      {
+        "metric": "humidity",
+        "val": -12
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1087",
+    "device_id": "esp32-paris-01",
+    "timestamp": "2026-11-27T10:54:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 26.5
+      },
+      {
+        "metric": "humidity",
+        "val": 40
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1088",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T10:56:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 19.3
+      },
+      {
+        "metric": "humidity",
+        "val": 51
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1089",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T10:58:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 25.2
+      },
+      {
+        "metric": "humidity",
+        "val": 62
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1090",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T11:00:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 22.0
+      },
+      {
+        "metric": "humidity",
+        "val": 50
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1091",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T11:02:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 26.0
+      },
+      {
+        "metric": "humidity",
+        "val": 50
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1092",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T11:04:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 19.6
+      },
+      {
+        "metric": "humidity",
+        "val": 59
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1093",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T11:06:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 24.2
+      },
+      {
+        "metric": "humidity",
+        "val": 49
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1094",
+    "device_id": "esp32-paris-01",
+    "timestamp": "2026-11-27T11:08:00Z",
+    "active": true,
+    "readings": {
+      "metric": "temp",
+      "val": 22.0
+    },
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1095",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T11:10:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 23.2
+      },
+      {
+        "metric": "humidity",
+        "val": 61
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1096",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T11:12:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 25.7
+      },
+      {
+        "metric": "humidity",
+        "val": 62
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1097",
+    "device_id": "esp32-paris-01",
+    "timestamp": "2026-11-27T11:14:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 26.8
+      },
+      {
+        "metric": "humidity",
+        "val": 52
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1098",
+    "device_id": "esp32-paris-04",
+    "timestamp": "2026-11-27T11:16:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 23.3
+      },
+      {
+        "metric": "humidity",
+        "val": 45
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1099",
+    "device_id": "esp32-paris-02",
+    "timestamp": "2026-11-27T11:18:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 22.7
+      },
+      {
+        "metric": "humidity",
+        "val": 42
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  },
+  {
+    "event_id": "EVT-1100",
+    "device_id": "esp32-paris-03",
+    "timestamp": "2026-11-27T11:20:00Z",
+    "active": true,
+    "readings": [
+      {
+        "metric": "temp",
+        "val": 20.5
+      },
+      {
+        "metric": "humidity",
+        "val": 61
+      }
+    ],
+    "tags": [
+      "lab",
+      "b1-ai"
+    ],
+    "last_error": null
+  }
+]

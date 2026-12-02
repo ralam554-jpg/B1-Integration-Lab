@@ -1,0 +1,22 @@
+2026-12-02 11:12:30 Page 1: HTTP 503
+2026-12-02 11:12:30 Retry 1/4 in 1.36s
+2026-12-02 11:12:32 Page 1: HTTP 429
+2026-12-02 11:12:32 Rate limited: waiting 2s
+2026-12-02 11:12:34 Page 1: HTTP 200, 25 events
+2026-12-02 11:12:34 Page 2: HTTP 200, 25 events
+2026-12-02 11:12:34 Page 3: HTTP 429
+2026-12-02 11:12:34 Rate limited: waiting 2s
+2026-12-02 11:12:36 Page 3: HTTP 200, 25 events
+2026-12-02 11:12:36 Corrupt JSON: page=4, HTTP=200
+2026-12-02 11:12:36 Headers: {'Server': 'BaseHTTP/0.6 Python/3.12.3', 'Date': 'Wed, 02 Dec 2026 10:12:36 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '60'}
+2026-12-02 11:12:36 Raw byte offset: 60
+2026-12-02 11:12:36 Retrying with strict=1
+2026-12-02 11:12:36 Page 4: HTTP 429
+2026-12-02 11:12:36 Rate limited: waiting 2s
+2026-12-02 11:12:38 Page 4: HTTP 200, 25 events
+2026-12-02 11:12:38 Page 5: HTTP 503
+2026-12-02 11:12:38 Retry 1/4 in 1.24s
+2026-12-02 11:12:39 Page 5: HTTP 429
+2026-12-02 11:12:39 Rate limited: waiting 2s
+2026-12-02 11:12:41 Page 5: HTTP 200, 0 events
+2026-12-02 11:12:41 SUCCESS: Harvested 100 events

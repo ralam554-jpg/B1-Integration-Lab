@@ -1,0 +1,250 @@
+Process PID: 22972
+Name:	sensor_daemon
+VmSize:	    2780 kB
+VmRSS:	    1860 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	    3296 kB
+VmRSS:	    2564 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	    3808 kB
+VmRSS:	    3076 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	    4320 kB
+VmRSS:	    3588 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	    4832 kB
+VmRSS:	    4100 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	    4832 kB
+VmRSS:	    4100 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	    5344 kB
+VmRSS:	    4612 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	    5856 kB
+VmRSS:	    5124 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	    6368 kB
+VmRSS:	    5636 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	    6880 kB
+VmRSS:	    6148 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	    6880 kB
+VmRSS:	    6148 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	    7392 kB
+VmRSS:	    6660 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	    7904 kB
+VmRSS:	    7172 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	    8416 kB
+VmRSS:	    7684 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	    8928 kB
+VmRSS:	    8196 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	    8928 kB
+VmRSS:	    8196 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	    9440 kB
+VmRSS:	    8708 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	    9952 kB
+VmRSS:	    9220 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	   10464 kB
+VmRSS:	    9732 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	   10976 kB
+VmRSS:	   10244 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	   11488 kB
+VmRSS:	   10756 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	   11488 kB
+VmRSS:	   10756 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	   12000 kB
+VmRSS:	   11268 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	   12512 kB
+VmRSS:	   11780 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+Name:	sensor_daemon
+VmSize:	   13024 kB
+VmRSS:	   12292 kB
+Threads:	1
+total 0
+lrwx------ 1 rawan rawan 64 Dec  2 10:55 0 -> /dev/pts/0
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 1 -> /home/rawan/b1_lab/logs/daemon.out
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 2 -> /home/rawan/b1_lab/logs/daemon.err
+l-wx------ 1 rawan rawan 64 Dec  2 10:55 3 -> /home/rawan/b1_lab/data/raw/daemon_burst.csv
+[1]+  Done                    ( ulimit -v 16384; exec bin/sensor_daemon data/raw/daemon_burst.csv ) > logs/daemon.out 2> logs/daemon.err
+Exit code: 0
+
+FORENSICS CONCLUSION
+
+The daemon was executed under a 16 MB virtual
+memory limit using ulimit -v 16384.
+
+Observed virtual memory: 13024 KB.
+Observed RSS: 12292 KB.
+Generated records: 200.
+Exit code: 0.
+
+The process completed without exceeding the
+configured memory limit.
+
+The source code intentionally leaks memory.
+If the virtual memory limit is exceeded,
+malloc can return NULL and the program
+explicitly returns exit code 137.
+
+No allocator failure was observed in this run.
+STDOUT and STDERR were captured separately.
+Open file descriptors were inspected using /proc.
